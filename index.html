@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Extended Tic Tac Toe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="header-text">
+          <h1>Extended Tic Tac Toe</h1>
+          <p class="subtitle">
+            Start on an endless grid. Each move must stay inside a 3×3 that
+            includes every piece played so far — until the board locks.
+          </p>
+        </div>
+        <button type="button" class="btn-reset" id="resetBtn">New Game</button>
+      </header>
+
+      <section class="status-bar">
+        <div class="status-card">
+          <span class="status-label">Turn</span>
+          <span class="status-value turn-indicator" id="turnDisplay">X</span>
+        </div>
+        <div class="status-card">
+          <span class="status-label">Moves</span>
+          <span class="status-value" id="moveCount">0</span>
+        </div>
+      </section>
+
+      <div class="board-shell">
+        <div class="board-viewport" id="viewport">
+          <div class="grid-layer" id="gridLayer"></div>
+          <div class="overlay-layer" id="overlayLayer"></div>
+        </div>
+      </div>
+
+      <p class="game-message" id="gameMessage" aria-live="polite"></p>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
